@@ -34,7 +34,11 @@ function Skills() {
                     >
                         {skillsData.map((skill, id) => (
                             <div className="skill--box" key={id} style={skillBoxStyle}>
-                                <img src={skillsImage(skill)} alt={skill} />
+                                {skillsImage(skill) ? (
+                                    <img src={skillsImage(skill)} alt='' />
+                                ) : (
+                                    <span aria-hidden='true' style={{fontSize: '2rem', color: theme.primary}}>&lt;/&gt;</span>
+                                )}
                                 <h3 style={{color: theme.tertiary}}>
                                     {skill}
                                 </h3>

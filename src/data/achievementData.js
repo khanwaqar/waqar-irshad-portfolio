@@ -8,7 +8,14 @@ import pythonAI from '../assets/png/achievements/pythonAI.png'
 
 
 export const achievementData = {
-    bio : "The illiterate of the 21st century will not be those who cannot read and write, but those who cannot learn, unlearn, and relearn. - Alvin Toffler",
+    bio : "Continued learning in backend engineering, full-stack development, and software delivery.",
+    certifications: [
+        'DevOps Foundations',
+        'Symfony 6 Framework: Getting Started (Hands-on 2024)',
+        'IBM Full Stack Software Developer Specialization',
+        'Agile Foundations',
+        'Search Techniques for Web Developers',
+    ],
     achievements : [
         {
             id : 1,

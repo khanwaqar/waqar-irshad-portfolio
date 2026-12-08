@@ -1,5 +1,5 @@
 .landing {
-  height: 100vh;
+  height: max(100vh, 760px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -92,7 +92,9 @@
 
 .lcr-buttonContainer {
   margin-top: 2rem;
-  width: 350px;
+  width: 100%;
+  gap: 1rem;
+  flex-wrap: wrap;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -238,5 +240,42 @@
     --img-size: 150px;
     left: 50%;
     top: 20%;
+  }
+}
+
+/* Let the longer professional introduction flow naturally on small screens. */
+@media (max-width: 600px) {
+  .landing {
+    height: auto;
+    min-height: 100vh;
+  }
+  .landing--container {
+    width: 100%;
+    height: auto;
+  }
+  .landing--container-left {
+    height: 220px;
+  }
+  .landing--img {
+    top: 180px;
+    --img-size: 200px;
+  }
+  .landing--container-right {
+    height: auto;
+    padding: 90px 1.5rem 3rem;
+  }
+  .lcr--content {
+    margin-top: 0;
+  }
+  .lcr--content h6 {
+    margin-bottom: 0;
+  }
+  .lcr-buttonContainer {
+    height: auto;
+    margin-top: 1.5rem;
+    gap: 1rem;
+  }
+  .lcr-buttonContainer button {
+    margin-top: 0;
   }
 }

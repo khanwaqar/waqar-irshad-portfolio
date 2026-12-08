@@ -168,6 +168,9 @@ function Contacts() {
         >
             <div className='contacts--container'>
                 <h1 style={{ color: theme.primary }}>Contacts</h1>
+                <p style={{ color: theme.tertiary, maxWidth: '760px', lineHeight: 1.7, marginBottom: '2rem' }}>
+                    {contactsData.availability}
+                </p>
                 <div className='contacts-body'>
                     {/* <div className='contacts-form'>
                         <form onSubmit={handleContactForm}>
@@ -282,7 +285,7 @@ function Contacts() {
 
                     <div className='contacts-details'>
                         <a
-                            // href={`mailto:${contactsData.email}`}
+                            href={`mailto:${contactsData.email}`}
                             className='personal-details'
                         >
                             <div className={classes.detailsIcon}>
@@ -293,7 +296,7 @@ function Contacts() {
                             </p>
                         </a>
                         <a
-                            // href={`tel:${contactsData.phone}`}
+                            href={`tel:${contactsData.phone}`}
                             className='personal-details'
                         >
                             <div className={classes.detailsIcon}>

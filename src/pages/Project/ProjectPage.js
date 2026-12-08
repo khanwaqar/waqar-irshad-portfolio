@@ -24,7 +24,7 @@ function ProjectPage() {
     // Generate dynamic SEO content based on projects
     const projectsCount = projectsData.length;
     const technologies = [...new Set(projectsData.flatMap(project => project.tags))].slice(0, 10);
-    const seoDescription = `Browse ${projectsCount}+ full-stack development projects by ${headerData.name}. Featuring React, Node.js, ${technologies.slice(0, 3).join(', ')} and more. See live demos and source code.`;
+    const seoDescription = `Explore ${projectsCount} work summaries and projects by ${headerData.name}, including PHP/Symfony backend systems, Python/Scrapy data extraction, Laravel integrations, and full-stack applications.`;
     const seoKeywords = `projects, portfolio projects, web development projects, react projects, ${technologies.join(', ')}, full stack projects, ${headerData.name} projects`;
 
     const useStyles = makeStyles((t) => ({
@@ -93,14 +93,14 @@ function ProjectPage() {
                 <meta property="og:url" content={`${headerData.siteUrl}/projects`} />
                 <meta property="og:title" content={`Projects | ${headerData.name} - ${headerData.title}`} />
                 <meta property="og:description" content={seoDescription} />
-                <meta property="og:image" content={headerData.image} />
+                <meta property="og:image" content={new URL(headerData.image, headerData.siteUrl).href} />
                 
                 {/* Twitter Card Meta Tags */}
                 <meta property="twitter:card" content="summary_large_image" />
                 <meta property="twitter:url" content={`${headerData.siteUrl}/projects`} />
                 <meta property="twitter:title" content={`Projects | ${headerData.name} - ${headerData.title}`} />
                 <meta property="twitter:description" content={seoDescription} />
-                <meta property="twitter:image" content={headerData.image} />
+                <meta property="twitter:image" content={new URL(headerData.image, headerData.siteUrl).href} />
                 <meta name="twitter:creator" content={headerData.twitterHandle} />
                 
                 {/* Structured Data for Project Collection */}
@@ -112,14 +112,14 @@ function ProjectPage() {
                         "description": seoDescription,
                         "url": `${headerData.siteUrl}/projects`,
                         "numberOfItems": projectsCount,
-                        "itemListElement": projectsData.slice(0, 5).map((project, index) => ({
+                        "itemListElement": projectsData.map((project, index) => ({
                             "@type": "ListItem",
                             "position": index + 1,
                             "item": {
                                 "@type": "CreativeWork",
                                 "name": project.projectName,
                                 "description": project.projectDesc,
-                                "url": `${headerData.siteUrl}/projects#${project.id}`,
+                                "url": `${headerData.siteUrl}/projects/${project.slug}`,
                                 "keywords": project.tags.join(', ')
                             }
                         }))
@@ -134,7 +134,7 @@ function ProjectPage() {
                 </Link>
                 <h1 style={{color: theme.secondary}}>My Projects</h1>
                 <p style={{color: theme.secondary, opacity: 0.8, marginTop: '0.5rem'}}>
-                    {projectsCount}+ projects showcasing full-stack development expertise
+                    {projectsCount} work summaries and projects across backend, data extraction, and full-stack development
                 </p>
             </header>
            
@@ -162,6 +162,7 @@ function ProjectPage() {
                                 tags={project.tags}
                                 code={project.code}
                                 demo={project.demo}
+                                demoLabel={project.demoLabel}
                                 image={project.image} 
                                 slug={project.slug}
                             />

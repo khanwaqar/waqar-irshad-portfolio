@@ -1,17 +1,16 @@
 import resume from '../assets/pdf/resume.pdf'
-import waqar from '../assets/png/waqar.png'
 
 export const headerData = {
     name: 'Muhammad Waqar Irshad',
-    title: 'Full Stack Web Developer',
-    description: "Full Stack Web Developer specializing in React, Node.js, and modern web technologies. Building scalable, user-focused applications with clean code and creative solutions.",
+    title: 'Senior Backend & Full-Stack Engineer',
+    description: 'I build backend applications, APIs, and automated data pipelines with PHP, Symfony, Laravel, Python, and Scrapy. Based in Pakistan, open to international remote opportunities.',
     image: '/waqar.png',
     resumePdf: resume,
     
     // SEO-specific fields
-    siteUrl: 'https://waqarlabs.online', // Replace with your actual domain
-    twitterHandle: '@khanwaqar278', // Replace with your actual Twitter handle
-    keywords: 'full stack developer, web developer, react developer, node.js, javascript, mongodb, express.js, MERN stack',
+    siteUrl: 'https://waqarlabs.online',
+    twitterHandle: '@khanwaqar278',
+    keywords: 'Muhammad Waqar Irshad, senior backend engineer, PHP, Symfony, Laravel, Python, Scrapy, web scraping, data extraction, REST APIs, full stack engineer, Craft CMS, technical lead, remote engineer',
     
     // Social links for SEO
     socialLinks: {

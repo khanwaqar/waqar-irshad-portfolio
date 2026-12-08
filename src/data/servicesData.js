@@ -5,7 +5,7 @@ import { FaServer, FaRobot, FaDatabase, FaProjectDiagram, FaCloud, FaTools, FaNe
 export const servicesData = [
     {
         id: 1,
-        title: 'Full Stack Web Development',
+        title: 'PHP / Symfony Backend Development',
         icon: <BsCodeSlash />
     },
     {
@@ -20,27 +20,27 @@ export const servicesData = [
     },
     {
         id: 4,
-        title: 'Database Design & Optimization',
+        title: 'Data Quality & Monitoring Systems',
         icon: <FaDatabase />
     },
     {
         id: 5,
-        title: 'System Integration & Automation Scripts',
+        title: 'Laravel & Shopify Integrations',
         icon: <FaRobot />
     },
     {
         id: 6,
-        title: 'Cloud & Server Deployment',
+        title: 'Craft CMS Development',
         icon: <FaCloud />
     },
     {
         id: 7,
-        title: 'Project Architecture & Code Review',
+        title: 'Full-Stack Web Applications',
         icon: <FaProjectDiagram />
     },
     {
         id: 8,
-        title: 'Technical Consulting & Mentorship',
+        title: 'System Design & Technical Leadership',
         icon: <FaTools />
     }
 ];

@@ -13,8 +13,11 @@ function Achievement() {
             {achievementData.achievements.length > 0 && (
                 <div className="achievement" id="achievement" style={{backgroundColor: theme.secondary}}>
                 <div className="achievement-body">
-                    <h1 style={{color: theme.primary}}>Achievements</h1>
+                    <h1 style={{color: theme.primary}}>Certifications & Learning</h1>
                     <h4 style={{color:theme.tertiary}}>{achievementData.bio}</h4>
+                    <ul style={{color: theme.tertiary, lineHeight: 1.8, marginTop: '1.5rem', paddingLeft: '1.2rem'}}>
+                        {achievementData.certifications.map(certificate => <li key={certificate}>{certificate}</li>)}
+                    </ul>
                 </div>
                 <div className="achievement-cards">
                     {achievementData.achievements.map(achieve => ( 

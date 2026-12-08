@@ -25,6 +25,8 @@ function Experience() {
                             jobtitle={exp.jobtitle}
                             company={exp.company}
                             startYear={exp.startYear}
+                            description={exp.description}
+                            highlights={exp.highlights}
                             endYear={exp.endYear}/>
                     ))}
                  </div>

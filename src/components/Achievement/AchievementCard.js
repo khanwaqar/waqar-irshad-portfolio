@@ -39,7 +39,7 @@ function AchievementCard({id, title, details, date, certificate , field, image})
                         </div>   
                     </div>
                 </div> 
-                <a target={'_blank'} href={certificate}>
+                <a target={'_blank'} rel='noopener noreferrer' href={certificate} aria-label={`View certificate: ${title}`}>
                 <div className="achievecard-imgcontainer">
                     <img src={image} alt="" />
                 </div>

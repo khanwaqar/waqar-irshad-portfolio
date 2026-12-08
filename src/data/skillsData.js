@@ -1,5 +1,14 @@
  export const skillsData = [
-    // Core Web
+    // Primary specialization, aligned with LinkedIn
+    'PHP',
+    'Symfony',
+    'Laravel',
+    'Python',
+    'Scrapy',
+    'MySQL',
+    'Craft CMS',
+    'REST APIs',
+    // Additional web development experience
     'HTML',
     'CSS',
     'Javascript',
@@ -11,17 +20,12 @@
     'Node JS',
     'Express',
     'Nest JS',
-    'PHP',
-    'Symfony',
-    'Python',
 
     // Frontend
-    'React',
     'Next JS',
 
     // Databases
     'MongoDB',
-    'MySQL',
     'PostgreSQL',
 
     // DevOps & Tools
@@ -32,7 +36,6 @@
     'Docker',
 
     // CMS & Platforms
-    'Craft CMS',
     'Yii2',
     'Wordpress',
 

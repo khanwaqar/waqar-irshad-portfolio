@@ -4,6 +4,9 @@ import { AiOutlineEye, AiOutlineGithub } from "react-icons/ai";
 import { FaArrowLeft, FaCheckCircle } from "react-icons/fa";
 import { projectsData } from "../../data/projectsData";
 import { ThemeContext } from "../../contexts/ThemeContext";
+import SEO from "../SEO/SEO";
+import { headerData } from "../../data/headerData";
+import placeholder from "../../assets/png/placeholder.png";
 import "./ProjectDetail.css";
 
 const ProjectDetail = () => {
@@ -25,11 +28,17 @@ const ProjectDetail = () => {
 
   return (
     <div className="projectDetail">
+      <SEO
+        title={`${project.projectName} | ${headerData.name}`}
+        description={project.projectDesc}
+        url={`${headerData.siteUrl}/projects/${project.slug}`}
+        image={project.image || headerData.image}
+      />
       {/* ---------- HERO IMAGE ---------- */}
       <div
         className="projectHero smallHero"
         style={{
-          backgroundImage: `url(${project.image})`,
+          backgroundImage: `url(${project.image || placeholder})`,
         }}
       >
         <div className="heroOverlay"></div>
@@ -69,7 +78,7 @@ const ProjectDetail = () => {
                 color: theme.secondary,
               }}
             >
-              <AiOutlineEye /> Live Demo
+              <AiOutlineEye /> {project.demoLabel || 'Live Demo'}
             </a>
           )}
           {project.code && (
@@ -119,7 +128,7 @@ const ProjectDetail = () => {
           {/* Features */}
           {project.features && project.features.length > 0 && (
             <section className="section">
-              <h2 style={{ color: theme.primary }}>Key Features</h2>
+              <h2 style={{ color: theme.primary }}>{project.featuresLabel || 'Key Features'}</h2>
               <ul className="featuresList">
                 {project.features.map((feature, i) => (
                   <li key={i} className="featureItem">

@@ -1,31 +1,61 @@
 export const experienceData = [
     {
         id: 1,
-        company: 'Zeropoint IT',
-        jobtitle: 'Full Stack Developer',
-        startYear: '2020',
-        endYear: 'Present'
+        company: 'Zeropoint.HR',
+        jobtitle: 'Senior Web Developer',
+        startYear: 'February 2020',
+        endYear: 'Present',
+        description: 'Working with Zimmo, a Belgian real estate platform, on large-scale data collection, backend applications, and internal business tools.',
+        highlights: [
+            'Developed crawlers for five real estate portals, retrieving millions of property records.',
+            'Contributed to hundreds of crawlers, extraction templates, web services, and internal tools.',
+            'Built PHP/Symfony backend applications, REST APIs, and Python/Scrapy extraction pipelines.',
+            'Designed data validation, comparison, monitoring systems, and operational dashboards.',
+            'Participated in system design, testing, deployment, troubleshooting, and maintenance.',
+        ],
+    },
+    {
+        id: 5,
+        company: 'Hybrid Mediaworks',
+        jobtitle: 'Freelance Software Engineer',
+        startYear: 'April 2025',
+        endYear: 'August 2025',
+        description: 'Freelance development of custom web applications, e-commerce solutions, CMS websites, and third-party integrations.',
+        highlights: [
+            'Integrated Shopify with a Laravel-based application.',
+            'Developed a custom Craft CMS website from scratch.',
+            'Built backend applications, REST API integrations, and full-stack e-commerce functionality.',
+        ],
     },
     {
         id: 2,
         company: 'Vizz Web Solutions',
-        jobtitle: 'Web Developer',
-        startYear: '2018',
-        endYear: '2020'
+        jobtitle: 'Senior Web Developer',
+        startYear: 'February 2018',
+        endYear: 'February 2020',
+        description: 'Progressed from PHP Developer to Senior Full-Stack Developer and Team Lead.',
+        highlights: [
+            'Led development teams through planning, implementation, and delivery of web applications.',
+            'Translated business requirements into full-stack applications, backend services, and REST APIs.',
+            'Collaborated with cross-functional teams on client-facing software.',
+        ],
     },
     {
         id: 3,
-        company: 'Estate Office',
+        company: 'Estate Office, Ministry of Housing and Works',
         jobtitle: 'Intern',
-        startYear: '2017',
-        endYear: '2018'
+        startYear: 'July 2017',
+        endYear: 'February 2018',
+        description: 'Completed an internship under the Prime Minister’s Youth Development Program in Islamabad.',
+        highlights: [],
     },
     {
         id: 4,
-        company: 'Zamtech',
+        company: 'ZAMH TECH',
         jobtitle: 'Web Developer',
-        startYear: '2016',
-        endYear: '2017'
-    }
-    
-]
+        startYear: 'September 2016',
+        endYear: 'January 2017',
+        description: 'Early professional web development experience in Rawalpindi.',
+        highlights: [],
+    },
+];

@@ -3,30 +3,29 @@ export const projectsData = [
     id: 5,
     projectName: "Zimmo - Real Estate Data Quality Platform",
     projectDesc:
-      "Developed a robust data pipeline to maintain the quality of Belgium’s second-largest real estate listings portal. Designed for scale, precision, and automation.",
+      "Data-quality systems, backend applications, and internal monitoring tools for Zimmo, a Belgian real estate platform, through Zeropoint.HR.",
     overview:
-      "Zimmo aggregates real estate data from multiple sources. The platform required a robust solution to detect, validate, and cleanse property data to ensure accurate listings.",
+      "Since February 2020, I have worked with Zimmo through Zeropoint.HR on data collection, validation, comparison, and operational monitoring.",
     problem:
-      "Data inconsistencies, duplicates and outdated listings from third-party sources were reducing user trust and search relevance.",
+      "Data collected from multiple property sources needs validation, comparison, and monitoring to support accurate and consistent data management.",
     solution:
-      "Implemented intelligent validation pipelines using PHP DOM Parser and Symfony, with deduplication, normalization, and automated cleansing backed by MySQL.",
+      "Designed data-quality and monitoring systems, developed PHP/Symfony backend applications and APIs, and built internal dashboards and analytical tools.",
     features: [
-      "Automated scraping with retry and backoff strategies",
-      "Deduplication & normalization routines",
-      "Rule-based and statistical data validation",
-      "Monitoring dashboard for data quality issues"
+      "Data validation and comparison systems",
+      "PHP/Symfony backend applications and REST APIs",
+      "Internal reporting and operational monitoring dashboards",
+      "System design, testing, deployment, and maintenance"
     ],
     impact:
-      "Improved listing accuracy by ~87% and reduced manual QA time by ~60%.",
+      "Supported data-quality checks and operational monitoring with automated systems and internal business tools.",
     techStack: {
-      frontend: "Symfony (Twig)",
+      frontend: "JavaScript",
       backend: "PHP, Symfony",
       database: "MySQL",
-      others: "DOM Parser, CRON, Supervisord"
+      others: "REST APIs, Git, Linux"
     },
     tags: [
       "PHP",
-      "DOM Parser",
       "Symfony",
       "MySQL",
       "Web Scraping",
@@ -34,11 +33,86 @@ export const projectsData = [
       "Real Estate Tech"
     ],
     demo: "https://zimmo.be",
+    demoLabel: "Client website",
+    featuresLabel: "My contributions",
     image:
       "https://img.static-rmg.be/a/view/q75/w1780/h875/5262255/capture-decran-2023-05-10-151553-jpg.jpg",
     slug: "zimmo-real-estate-data-quality",
     category: "Web Scraping & Data Engineering",
-    date: "2020",
+    date: "February 2020 – Present",
+    type: "Zeropoint.HR · Zimmo",
+  },
+
+  {
+    id: 11,
+    projectName: "Real Estate Data Extraction",
+    projectDesc: "Python/Scrapy crawlers for five real estate portals, retrieving millions of property records for Zimmo through Zeropoint.HR.",
+    overview: "Automated data collection within the Zimmo engagement, alongside a broader ecosystem of crawlers, extraction templates, web services, and internal tools.",
+    solution: "Developed automated crawlers and data extraction pipelines using Python and Scrapy, with PHP/Symfony backend development.",
+    features: ["Crawlers for five real estate portals", "Automated Python/Scrapy extraction pipelines", "Contributions to hundreds of crawlers, templates, services, and tools"],
+    featuresLabel: "My contributions",
+    impact: "Retrieved millions of property records across the five portals. This is collection scale, not a claimed daily or monthly throughput.",
+    tags: ["Python", "Scrapy", "PHP", "Symfony", "Web Scraping"],
+    slug: "real-estate-data-extraction",
+    category: "Web Scraping & Data Engineering",
+    date: "February 2020 – Present",
+    type: "Zeropoint.HR · Zimmo",
+  },
+
+  {
+    id: 12,
+    projectName: "Laravel & Shopify Integration",
+    projectDesc: "Shopify integration with a Laravel-based application, delivered during a freelance engagement with Hybrid Mediaworks.",
+    overview: "Freelance work on custom web applications, e-commerce solutions, and third-party integrations.",
+    solution: "Integrated Shopify with a Laravel-based application and developed backend functionality and REST API integrations.",
+    features: ["Shopify integration with Laravel", "Backend application development", "REST API integrations"],
+    featuresLabel: "My contributions",
+    tags: ["PHP", "Laravel", "Shopify", "REST APIs"],
+    slug: "laravel-shopify-integration",
+    category: "Backend & Integrations",
+    date: "April 2025 – August 2025",
+    type: "Hybrid Mediaworks · Freelance",
+  },
+
+  {
+    id: 14,
+    projectName: "Aabroo — Custom E-commerce Platform",
+    projectDesc: "A custom e-commerce platform built with Craft CMS, PHP, Twig, and MySQL, covering product management, inventory, checkout, and orders.",
+    overview: "Designed and developed Aabroo, a custom e-commerce platform with product catalogue and variant management, inventory controls, and a mobile-friendly administration experience.",
+    solution: "Built the platform using Craft CMS, PHP, Twig, and MySQL, with automated testing and deployment. Used AI-assisted and agentic software development workflows during implementation.",
+    features: [
+      "Product catalogue and variant management",
+      "Inventory and stock management",
+      "Shopping cart and checkout",
+      "Order management and tracking",
+      "Mobile-friendly administration",
+      "Automated testing and deployment",
+      "AI-assisted and agentic software development workflows",
+    ],
+    featuresLabel: "Features & development workflows",
+    techStack: {
+      frontend: "Twig",
+      backend: "PHP, Craft CMS",
+      database: "MySQL",
+    },
+    tags: ["Craft CMS", "PHP", "Twig", "MySQL", "E-commerce", "AI-assisted Development"],
+    demo: "https://aabroo.com.pk",
+    demoLabel: "Visit website",
+    slug: "aabroo-custom-ecommerce-platform",
+    category: "E-commerce & Marketplaces",
+  },
+
+  {
+    id: 13,
+    projectName: "Custom Craft CMS Website",
+    projectDesc: "A custom Craft CMS website developed from scratch as part of a freelance engagement with Hybrid Mediaworks.",
+    overview: "CMS-based website development within an engagement covering custom web applications, e-commerce, and integrations.",
+    solution: "Developed a custom Craft CMS website from scratch using PHP, JavaScript, and MySQL.",
+    tags: ["PHP", "Craft CMS", "JavaScript", "MySQL"],
+    slug: "custom-craft-cms-website",
+    category: "CMS & Web Development",
+    date: "April 2025 – August 2025",
+    type: "Hybrid Mediaworks · Freelance",
   },
 
   {

@@ -7,7 +7,7 @@ import { useHistory } from 'react-router-dom';
 import placeholder from '../../../assets/png/placeholder.png';
 import './SingleProject.css';
 
-function SingleProject({ id, name, desc, tags, code, demo, image, theme, slug }) {
+function SingleProject({ id, name, desc, tags, code, demo, demoLabel = 'Live demo', image, theme, slug }) {
     const history = useHistory();
     
     const useStyles = makeStyles((t) => ({
@@ -68,19 +68,23 @@ function SingleProject({ id, name, desc, tags, code, demo, image, theme, slug })
                         backgroundImage: `url(${image || placeholder})`
                     }}
                     onClick={handleCardClick}
+                    role='link'
+                    tabIndex={0}
+                    aria-label={`Read about ${name}`}
+                    onKeyDown={(event) => {
+                        if (event.key === 'Enter' && event.target === event.currentTarget) {
+                            history.push(`/projects/${slug}`);
+                        }
+                    }}
                 >
                     <div className='projectContent'>
                         <div className='project--showcaseBtn' onClick={handleLinkClick}>
-                            <a
+                            {demo && <a
                                 href={demo}
                                 target='_blank'
                                 rel='noreferrer'
                                 className={classes.iconBtn}
-                                aria-labelledby={`${name
-                                    .replace(' ', '-')
-                                    .toLowerCase()} ${name
-                                    .replace(' ', '-')
-                                    .toLowerCase()}-demo`}
+                                aria-label={`${demoLabel}: ${name}`}
                             >
                                 <FaPlay
                                     id={`${name
@@ -89,8 +93,8 @@ function SingleProject({ id, name, desc, tags, code, demo, image, theme, slug })
                                     className={classes.icon}
                                     aria-label='Demo'
                                 />
-                            </a>
-                            <a
+                            </a>}
+                            {code && <a
                                 href={code}
                                 target='_blank'
                                 rel='noreferrer'
@@ -108,7 +112,7 @@ function SingleProject({ id, name, desc, tags, code, demo, image, theme, slug })
                                     className={classes.icon}
                                     aria-label='Code'
                                 />
-                            </a>
+                            </a>}
                         </div>
                     </div>
                     <p
