@@ -6,6 +6,7 @@ import { contactsData } from '../../data/contactsData';
 import { educationData } from '../../data/educationData';
 import { experienceData } from '../../data/experienceData';
 import { projectsData } from '../../data/projectsData';
+import { skillsImage } from '../../utils/skillsImage';
 import SEO from '../SEO/SEO';
 import PortfolioProjectCard from './PortfolioProjectCard';
 import './PortfolioHome.css';
@@ -15,6 +16,7 @@ const featuredSlugs = [
     'tripverse-travel-planner',
     'finora-personal-freelance-finance',
     'careerpilot-job-search-workspace',
+    'point-of-sale-retail-system',
     'aabroo-custom-ecommerce-platform',
     'zimmo-real-estate-data-quality',
 ];
@@ -22,27 +24,23 @@ const featuredSlugs = [
 const expertise = [
     {
         title: 'Backend & APIs',
-        skills: 'PHP, Symfony, Laravel, Node.js, REST APIs, FastAPI',
+        skills: ['PHP', 'Symfony', 'Laravel', 'Node JS', 'Express', 'Nest JS', 'Fastify', 'REST APIs'],
     },
     {
         title: 'Data engineering',
-        skills: 'Python, Scrapy, crawling, extraction, validation, monitoring',
+        skills: ['Python', 'Scrapy', 'Data extraction', 'Data validation', 'Monitoring'],
     },
     {
-        title: 'Applied AI',
-        skills: 'LLM integrations, embeddings, pgvector, semantic search, grounded Q&A',
+        title: 'Applied AI & retrieval',
+        skills: ['LLM integrations', 'Embeddings', 'pgvector', 'Semantic search', 'Grounded Q&A'],
     },
     {
         title: 'Frontend & CMS',
-        skills: 'React, Next.js, Craft CMS, Twig, JavaScript, TypeScript',
+        skills: ['React', 'Next JS', 'JavaScript', 'TypeScript', 'Craft CMS', 'WordPress', 'Tailwind'],
     },
     {
-        title: 'Data stores',
-        skills: 'PostgreSQL, MongoDB, MySQL, SQLite, Redis',
-    },
-    {
-        title: 'Delivery',
-        skills: 'Linux, Docker, Nginx, Git, CI/CD, production support',
+        title: 'Data stores & delivery',
+        skills: ['PostgreSQL', 'MongoDB', 'MySQL', 'SQLite', 'Redis', 'Docker', 'Nginx', 'Git', 'Ubuntu', 'AWS'],
     },
 ];
 
@@ -162,11 +160,22 @@ function PortfolioHome() {
                 <section className="portfolio-section" id="expertise">
                     <div className="portfolio-wrap">
                         <div className="portfolio-section-head">
-                            <div><div className="portfolio-kicker">Toolkit / 03</div><h2>Tools I put to work.</h2></div>
-                            <p className="portfolio-section-intro">A broad engineering toolkit, with depth in backend systems, data-intensive products, and practical AI integrations.</p>
+                            <div><div className="portfolio-kicker">Skills / 03</div><h2>Tools I put to work.</h2></div>
+                            <p className="portfolio-section-intro">Grouped around my core work in backend engineering, data-intensive products, practical AI, and full-stack delivery.</p>
                         </div>
                         <div className="portfolio-skills-grid">
-                            {expertise.map((item) => <article className="portfolio-skill-card" key={item.title}><h3>{item.title}</h3><p>{item.skills}</p></article>)}
+                            {expertise.map((item) => <article className="portfolio-skill-card" key={item.title}>
+                                <h3>{item.title}</h3>
+                                <div className="portfolio-skill-list">
+                                    {item.skills.map((skill) => {
+                                        const icon = skillsImage(skill);
+                                        return <span className="portfolio-skill-item" key={skill}>
+                                            <span className="portfolio-skill-icon">{icon ? <img src={icon} alt="" loading="lazy" /> : <b aria-hidden="true">{skill.slice(0, 2).toUpperCase()}</b>}</span>
+                                            <span>{skill}</span>
+                                        </span>;
+                                    })}
+                                </div>
+                            </article>)}
                         </div>
                     </div>
                 </section>

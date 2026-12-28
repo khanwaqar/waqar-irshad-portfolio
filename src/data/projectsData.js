@@ -307,52 +307,14 @@ export const projectsData = [
       "Inventory Management",
       "Billing System"
     ],
-    demo: "https://pos.waqarlabs.online",
+    demo: "https://pos-demo.nestcraftsol.com",
+    demoLabel: "Live project",
+    type: "Nestcraft Solutions · Live",
+    status: "Live",
     image:
       "https://dl.dropboxusercontent.com/scl/fi/l65l7ee3y4qx8ntppasua/pos.png?rlkey=5bdevfxyuw7xthilgf13abqlh&st=lwdmdb0x&dl=0",
     slug: "point-of-sale-retail-system",
     category: "Business Applications"
-  },
-
-  {
-    id: 2,
-    projectName: "Dupatta Store Pakistan - E-commerce Website",
-    projectDesc:
-      "Custom-built eCommerce platform for a traditional Pakistani clothing store. Full WordPress development with custom PHP themes, responsive Bootstrap design, and WooCommerce integration.",
-    overview:
-      "An eCommerce storefront designed for a small business selling traditional garments with local payment and shipping options.",
-    problem:
-      "The client needed a reliable store with mobile-first design and easy product management.",
-    solution:
-      "Custom WordPress theme with WooCommerce, performance optimizations, and responsive UI tuned for mobile shoppers.",
-    features: [
-      "Custom product pages & variants",
-      "Mobile-first responsive design",
-      "WooCommerce integration",
-      "SEO & performance tuning"
-    ],
-    impact:
-      "Increased monthly online orders and improved mobile conversion rates.",
-    techStack: {
-      frontend: "WordPress (PHP, Bootstrap)",
-      backend: "PHP, MySQL",
-      ecom: "WooCommerce"
-    },
-    tags: [
-      "WordPress",
-      "PHP",
-      "HTML5",
-      "CSS3",
-      "Bootstrap",
-      "JavaScript",
-      "E-commerce",
-      "WooCommerce"
-    ],
-    demo: "https://dupattastore.pk/",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdDGS05QN2TDQ_yoJBHzeivrRkRId2vzxYVA&s",
-    slug: "dupatta-store-ecommerce",
-    category: "E-commerce & Marketplaces"
   },
 
   {
@@ -394,45 +356,6 @@ export const projectsData = [
       "https://miro.medium.com/v2/resize:fit:834/1*GnGqRTTWBhWqdwaVFUfCmg.jpeg",
     slug: "digiebot-crypto-trading",
     category: "Financial Technology"
-  },
-
-  {
-    id: 10,
-    projectName: "Sales Deals - AI-Powered Sales Aggregator",
-    projectDesc:
-      "Aggregates and classifies live eCommerce sales using scraping and ML-based categorization.",
-    overview:
-      "Sales Deals monitors merchants and surfaces the best promotions with ML-based classification and ranking.",
-    problem:
-      "Shoppers struggle to find relevant deals across many stores and channels in real time.",
-    solution:
-      "Built scraping pipelines, ML classifiers for deal relevance and caching layers for performance (Redis).",
-    features: [
-      "High-throughput scraping & deduplication",
-      "ML-based category mapping",
-      "Personalized deal recommendations",
-      "Realtime feed with caching"
-    ],
-    impact:
-      "Published 10K+ deals daily with high category accuracy and improved engagement for users.",
-    techStack: {
-      frontend: "Next.js",
-      backend: "Python (scrapers), Flask",
-      database: "Redis, MongoDB"
-    },
-    tags: [
-      "Next.js",
-      "Python",
-      "Artificial Intelligence",
-      "Web Scraping",
-      "Redis",
-      "Data Analysis"
-    ],
-    demo: "https://salesdeals.waqarlabs.online",
-    image:
-      "https://dl.dropboxusercontent.com/scl/fi/3y8y0h2hvs0ixebfgd4h3/salesdeals.png?rlkey=kr5a0thdxstnu4yj6p3ahwi9t&st=1hguffmo&dl=0",
-    slug: "sales-deals-ai-aggregator",
-    category: "AI & Machine Learning"
   },
 
   {
