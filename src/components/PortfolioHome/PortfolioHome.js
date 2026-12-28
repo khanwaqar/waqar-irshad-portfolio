@@ -90,7 +90,7 @@ function PortfolioHome() {
                             <p className="portfolio-intro"><strong>I’m {headerData.name}</strong> — a backend and full-stack engineer building dependable software across data, business workflows, and product applications.</p>
                             <div className="portfolio-actions">
                                 <a className="portfolio-button is-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-                                <a className="portfolio-button is-secondary" href={headerData.resumePdf} target="_blank" rel="noreferrer">View résumé <span aria-hidden="true">↗</span></a>
+                                <a className="portfolio-button is-secondary" href={headerData.resumePdf} download="Muhammad-Waqar-Irshad-CV.pdf">Download CV <span aria-hidden="true">↓</span></a>
                             </div>
                             <div className="portfolio-hero-foot">
                                 <span>Backend &amp; APIs</span><span>Data engineering</span><span>Product builds</span>

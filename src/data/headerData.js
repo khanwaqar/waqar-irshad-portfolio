@@ -3,14 +3,14 @@ import resume from '../assets/pdf/resume.pdf'
 export const headerData = {
     name: 'Muhammad Waqar Irshad',
     title: 'Senior Backend & Full-Stack Engineer',
-    description: 'I build backend systems, APIs, data pipelines, and product applications with PHP, Symfony, Laravel, Python, and modern JavaScript. I also build and ship products through Nestcraft Solutions.',
+    description: 'Muhammad Waqar Irshad is a senior backend and full-stack engineer building PHP/Symfony systems, Python/Scrapy data pipelines, APIs, and product applications.',
     image: '/waqar.png',
     resumePdf: resume,
     
     // SEO-specific fields
-    siteUrl: 'https://waqarlabs.online',
+    siteUrl: 'https://waqar-irshad-portfolio.vercel.app',
     twitterHandle: '@khanwaqar278',
-    keywords: 'Muhammad Waqar Irshad, senior backend engineer, PHP, Symfony, Laravel, Python, Scrapy, web scraping, data extraction, REST APIs, full stack engineer, Craft CMS, technical lead, remote engineer',
+    keywords: 'Muhammad Waqar Irshad, senior backend engineer, full-stack engineer, PHP, Symfony, Laravel, Python, Scrapy, web scraping, data engineering, REST APIs, React, Next.js, Craft CMS, software engineer Pakistan',
     
     // Social links for SEO
     socialLinks: {
