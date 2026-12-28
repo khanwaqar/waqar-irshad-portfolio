@@ -81,6 +81,7 @@ import craftcms from '../assets/svg/skills/craftcms.svg'
 import express from '../assets/svg/skills/Express.svg'
 import nest from '../assets/svg/skills/Nest.js.svg'
 import symfony from '../assets/svg/skills/Symfony.svg'
+import sqlite from '../assets/svg/skills/sqlite.svg'
 
 
 export const skillsImage = (skill) => {
@@ -248,6 +249,8 @@ export const skillsImage = (skill) => {
             return nest;
         case 'symfony':
             return symfony;
+        case 'sqlite':
+            return sqlite;
         case 'express':
             return express;
         default:
