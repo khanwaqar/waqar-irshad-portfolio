@@ -26,6 +26,26 @@ function ProjectDetail() {
     const recommendations = relatedProjects.length > 0
         ? relatedProjects
         : projectsData.filter((item) => item.slug !== project.slug).slice(0, 3);
+    const projectSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'CreativeWork',
+        name: project.projectName,
+        description: project.projectDesc,
+        url: `${headerData.siteUrl}/projects/${project.slug}`,
+        ...(screenshot ? { image: new URL(project.image, headerData.siteUrl).href } : {}),
+        ...(project.category ? { genre: project.category } : {}),
+        ...(project.tags && project.tags.length ? { keywords: project.tags.join(', ') } : {}),
+        creator: {
+            '@type': 'Person',
+            name: headerData.name,
+            url: headerData.siteUrl,
+        },
+        isPartOf: {
+            '@type': 'WebSite',
+            name: `${headerData.name} Portfolio`,
+            url: headerData.siteUrl,
+        },
+    };
 
     return (
         <div className="portfolio-page portfolio-project-detail-page">
@@ -34,6 +54,7 @@ function ProjectDetail() {
                 description={project.projectDesc}
                 url={`${headerData.siteUrl}/projects/${project.slug}`}
                 image={screenshot ? project.image : headerData.image}
+                structuredData={projectSchema}
             />
             <header className="portfolio-nav">
                 <div className="portfolio-wrap portfolio-nav-inner">
