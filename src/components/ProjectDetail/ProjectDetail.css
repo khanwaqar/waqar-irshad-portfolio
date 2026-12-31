@@ -60,3 +60,7 @@
     .portfolio-detail-nav { display: none; }
     .portfolio-detail-actions .portfolio-button { flex: 1; }
 }
+
+.portfolio-detail-section h2.portfolio-case-heading { margin-top: 28px; font-size: 26px; }
+.portfolio-case-list { padding-left: 20px; color: #aab0a6; font-size: 14px; line-height: 1.8; }
+.portfolio-case-list li + li { margin-top: 10px; }
