@@ -194,3 +194,20 @@
     .portfolio-actions .portfolio-button { flex: 1; }
     .portfolio-project { padding: 19px; }
 }
+
+/* Product leadership profile */
+.portfolio-profile { min-width: 0; padding: 26px; border: 1px solid var(--portfolio-line); border-radius: 12px; background: linear-gradient(145deg, #1d241a, var(--portfolio-panel)); box-shadow: 0 24px 70px #0004; }
+.portfolio-profile-head { display: flex; align-items: center; gap: 16px; }
+.portfolio-profile-head img { width: 82px; height: 82px; flex: 0 0 82px; object-fit: cover; border-radius: 50%; border: 2px solid var(--portfolio-lime); }
+.portfolio-profile-head h2 { font: 600 19px/1.25 var(--portfolio-sans); letter-spacing: -.02em; }
+.portfolio-profile-head p { color: var(--portfolio-muted); font-size: 12px; margin-top: 5px; }
+.portfolio-profile-metric { display: flex; flex-direction: column; padding: 22px 0; margin-top: 20px; border-top: 1px solid var(--portfolio-line); border-bottom: 1px solid var(--portfolio-line); }
+.portfolio-profile-metric strong { font: 500 39px/1.05 var(--portfolio-serif); color: var(--portfolio-lime); }
+.portfolio-profile-metric span, .portfolio-profile-steps span { color: var(--portfolio-muted); font-size: 12px; }
+.portfolio-profile-steps { display: grid; gap: 13px; margin: 22px 0; }
+.portfolio-profile-steps div { border-left: 2px solid var(--portfolio-lime); padding-left: 12px; display: flex; flex-direction: column; }
+.portfolio-profile-steps b { font-size: 14px; }
+.portfolio-profile > a { color: var(--portfolio-lime); font-weight: 650; font-size: 13px; }
+.portfolio-profile > a:hover { text-decoration: underline; }
+.portfolio-page section[id] { scroll-margin-top: 88px; }
+@media (max-width: 760px) { .portfolio-profile { max-width: 100%; padding: 22px; } }

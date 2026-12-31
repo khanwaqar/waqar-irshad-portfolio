@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { productCaseStudies } from '../../data/productCaseStudies';
 import './PortfolioHome.css';
 
 function PortfolioProjectCard({ project, index, featured = false }) {
@@ -9,7 +10,7 @@ function PortfolioProjectCard({ project, index, featured = false }) {
         <article className={`portfolio-project${featured ? ' is-featured' : ''}`}>
             <div className="portfolio-project-copy">
                 <div className="portfolio-project-top">
-                    <span className="portfolio-project-index">{String(index + 1).padStart(2, '0')} — {project.category || 'ENGINEERING'}</span>
+                    <span className="portfolio-project-index">{project.category || 'Engineering'}</span>
                     <Link className="portfolio-project-arrow" to={`/projects/${project.slug}`} aria-label={`Read about ${project.projectName}`}>↗</Link>
                 </div>
                 <h3><Link to={`/projects/${project.slug}`}>{project.projectName}</Link></h3>
@@ -20,7 +21,7 @@ function PortfolioProjectCard({ project, index, featured = false }) {
                 <div className="portfolio-project-meta">
                     {project.status && <span>{project.status}</span>}
                     {project.demo && <a href={project.demo} target="_blank" rel="noreferrer">{project.demoLabel || 'Open project'} ↗</a>}
-                    <Link to={`/projects/${project.slug}`}>Project details →</Link>
+                    <Link to={`/projects/${project.slug}`}>{productCaseStudies[project.slug] ? 'Read case study →' : 'Project details →'}</Link>
                 </div>
             </div>
             {screenshot ? (

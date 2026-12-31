@@ -28,14 +28,14 @@ export const projectsData = [
     features: ["Explore destination guides", "Build and edit day-by-day itineraries", "Save accommodation and stay estimates", "Review budget totals while planning"],
     featuresLabel: "Available features",
     note: "Some local guide entries and prices remain incomplete or unverified.",
-    tags: ["React", "Node.js", "MongoDB", "Google Places APIs"],
+    tags: ["Next.js", "NestJS", "PostgreSQL", "Travel Planning"],
     demo: "https://tripverse.nestcraftsol.com",
     demoLabel: "Live project",
     image: "/images/projects/tripverse-live.webp",
     slug: "tripverse-travel-planner",
     category: "Travel & Planning",
     type: "Nestcraft Solutions · Live",
-    status: "Live · content in progress"
+    status: "Deployed MVP · content in progress"
   },
   {
     id: 7,
@@ -46,7 +46,7 @@ export const projectsData = [
     solution: "Built a multi-workspace finance app with account transactions, budget tracking, recurring transaction templates, and invoice-to-income workflows.",
     features: ["Personal and freelance workspaces", "Accounts, balances, and transactions", "Budgets by month and category", "Recurring transaction templates", "Freelance clients and invoices"],
     featuresLabel: "Available features",
-    tags: ["Next.js", "TypeScript", "MongoDB", "Personal Finance", "Freelance Tools"],
+    tags: ["Personal Finance", "Freelance Tools", "Budgeting", "Invoicing"],
     demo: "https://finora-staging.nestcraftsol.com",
     demoLabel: "Open staging",
     image: "/images/projects/finora-live.webp",
@@ -72,13 +72,14 @@ export const projectsData = [
     slug: "careerpilot-job-search-workspace",
     category: "Career Technology",
     type: "Nestcraft Solutions · Account required",
-    status: "Live · sign-in required"
+    status: "Deployed MVP · sign-in required"
   },
   {
     id: 18,
     projectName: "Nestcraft Business Suite — Operations Platform",
     projectDesc: "A modular business operations platform for wholesale, retail, restaurant, and medical shop workflows.",
     overview: "A private product build bringing inventory, sales, returns, and location-aware stock into configurable business variants.",
+    problem: "Different small businesses have distinct operating workflows, while inventory and sales foundations can be shared.",
     solution: "Developed variant-specific workflows for wholesale, small retail, restaurant, and medical shop use, with shared foundations for locations and inventory.",
     features: ["Business variants for different workflows", "Location-aware inventory and transfers", "Retail checkout and returns", "Restaurant menu and kitchen ticket flows", "Medical inventory batches and expiry handling"],
     featuresLabel: "Implemented product areas",
@@ -93,6 +94,7 @@ export const projectsData = [
     projectName: "ChatCraft AI — WhatsApp Lead Assistant",
     projectDesc: "A WhatsApp-first conversation assistant being developed for the Aabroo customer-support pilot.",
     overview: "ChatCraft AI handles inbound WhatsApp messages, keeps delivery status records, and prepares replies for human review in the pilot workflow.",
+    problem: "Recurring customer enquiries can take time to answer and require accurate product and business context.",
     solution: "Built a staging foundation for webhook-based message intake, conversation records, delivery status tracking, and human-reviewed reply drafts.",
     features: ["WhatsApp webhook intake", "Inbound conversation records", "Message delivery status tracking", "Reply drafts held for human review"],
     featuresLabel: "Pilot capabilities",
@@ -101,7 +103,7 @@ export const projectsData = [
     slug: "chatcraft-ai-whatsapp-assistant",
     category: "AI & Messaging",
     type: "Aabroo pilot · Private staging",
-    status: "Private staging · human review"
+    status: "Pilot / staging · human review"
   },
   {
     id: 20,
@@ -197,9 +199,9 @@ export const projectsData = [
   {
     id: 14,
     projectName: "Aabroo — Custom E-commerce Platform",
-    projectDesc: "A custom e-commerce platform built with Craft CMS, PHP, Twig, and MySQL, covering product management, inventory, checkout, and orders.",
+    projectDesc: "A live modest-fashion e-commerce business with catalogue, checkout, and order workflows; separate from the back-office operations system.",
     overview: "Designed and developed Aabroo, a custom e-commerce platform with product catalogue and variant management, inventory controls, and a mobile-friendly administration experience.",
-    solution: "Built the platform using Craft CMS, PHP, Twig, and MySQL, with automated testing and deployment. Used AI-assisted and agentic software development workflows during implementation.",
+    solution: "Built and evolved the e-commerce platform using PHP, Symfony and MySQL, with AI-assisted development workflows during implementation.",
     features: [
       "Product catalogue and variant management",
       "Inventory and stock management",
@@ -212,14 +214,15 @@ export const projectsData = [
     featuresLabel: "Features & development workflows",
     techStack: {
       frontend: "Twig",
-      backend: "PHP, Craft CMS",
+      backend: "PHP, Symfony",
       database: "MySQL",
     },
-    tags: ["Craft CMS", "PHP", "Twig", "MySQL", "E-commerce", "AI-assisted Development"],
+    tags: ["Symfony", "PHP", "Twig", "MySQL", "E-commerce", "AI-assisted Development"],
     demo: "https://aabroo.com.pk",
     demoLabel: "Visit website",
     slug: "aabroo-custom-ecommerce-platform",
     category: "E-commerce & Marketplaces",
+    status: "Live e-commerce business",
   },
 
   {
@@ -253,7 +256,7 @@ export const projectsData = [
       "Responsive Next.js frontend with offline caching"
     ],
     impact:
-      "Increased average session duration by 2.5x and CTR on recommendations significantly improved.",
+      "Built an AI-assisted news discovery experience; adoption and engagement metrics are not reported.",
     techStack: {
       frontend: "Next.js (React)",
       backend: "Node.js, Express",
@@ -278,23 +281,23 @@ export const projectsData = [
 
   {
     id: 9,
-    projectName: "Point of Sale (POS) - Retail Management System",
+    projectName: "Wholesale POS — Operational Business System",
     projectDesc:
-      "POS platform for retail businesses featuring inventory, billing, and reporting dashboards.",
+      "An operational management system used by a wholesale clothing business, with inventory, purchasing, sales and production workflows.",
     overview:
-      "A lightweight POS system for SMB retailers that supports offline usage, fast billing, and simple inventory controls.",
+      "A business operations system for a wholesale clothing business, with purchasing, inventory, sales and production records.",
     problem:
-      "Retail shops needed a fast, offline-capable billing system without heavy infrastructure requirements.",
+      "The business needed a central workflow for tracking stock, purchases, sales and production without fragmented records.",
     solution:
-      "Built a React Vite frontend with local-first data sync and Node.js backend using SQLite for quick deployment.",
+      "Built a locally deployable business system with a React frontend, Node.js backend and SQLite storage.",
     features: [
-      "Fast billing & barcode scanning",
-      "Inventory tracking and reorder alerts",
-      "Printable invoices & sales reports",
-      "Offline-first sync with conflict resolution"
+      "Purchasing and inventory records",
+      "Sales and returns",
+      "Production workflows",
+      "Business reporting"
     ],
     impact:
-      "Reduced average checkout time by ~40% and improved stock accuracy for clients.",
+      "In operational use at a wholesale clothing business.",
     techStack: {
       frontend: "React (Vite)",
       backend: "Node.js",
@@ -309,8 +312,8 @@ export const projectsData = [
     ],
     demo: "https://pos-demo.nestcraftsol.com",
     demoLabel: "Live project",
-    type: "Nestcraft Solutions · Live",
-    status: "Live",
+    type: "Nestcraft Solutions · Operational",
+    status: "In operational use",
     image:
       "https://dl.dropboxusercontent.com/scl/fi/l65l7ee3y4qx8ntppasua/pos.png?rlkey=5bdevfxyuw7xthilgf13abqlh&st=lwdmdb0x&dl=0",
     slug: "point-of-sale-retail-system",
@@ -457,7 +460,7 @@ export const projectsData = [
       "Merchant dashboard for submitting offers"
     ],
     impact:
-      "Increased local merchant engagement and improved user discovery of nearby discounts.",
+      "Built location-based discovery and merchant-facing functionality.",
     techStack: {
       frontend: "Native mobile (Android/iOS) or hybrid",
       backend: "PHP (CodeIgniter)",

@@ -25,6 +25,7 @@ function SEO({
             image: imageUrl,
             sameAs: Object.values(headerData.socialLinks).filter(Boolean),
             knowsAbout: [
+                'Product management', 'Product roadmaps', 'Technical leadership', 'SaaS', 'AI automation',
                 'PHP', 'Symfony', 'Laravel', 'Python', 'Scrapy', 'Data engineering',
                 'REST APIs', 'React', 'Next.js', 'Software architecture',
             ],

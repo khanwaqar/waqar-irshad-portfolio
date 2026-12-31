@@ -1,14 +1,27 @@
 export const experienceData = [
     {
+        id: 6,
+        company: 'Nestcraft Solutions (SMC-Pvt) Ltd.',
+        jobtitle: 'Founder & Technical Product Lead',
+        startYear: 'October 2025',
+        endYear: 'Present',
+        description: 'Independent, part-time entrepreneurial venture alongside commercial employment.',
+        highlights: [
+            'Define product vision, MVP scope, requirements, feature priorities and phased roadmaps.',
+            'Evaluate technical architecture, deployment options, AI integrations and operational trade-offs.',
+            'Guide product concepts toward usable MVPs and pilot workflows; explore pricing and go-to-market approaches.',
+        ],
+    },
+    {
         id: 1,
         company: 'Zeropoint.HR',
         jobtitle: 'Senior Web Developer',
         startYear: 'February 2020',
         endYear: 'Present',
-        description: 'Working with Zimmo, a Belgian real estate platform, on large-scale data collection, backend applications, and internal business tools.',
+        description: 'Commercial engineering for a European real estate platform through Zeropoint.HR, translating data-quality and operational needs into reliable software.',
         highlights: [
-            'Developed crawlers for five real estate portals, retrieving millions of property records.',
-            'Contributed to hundreds of crawlers, extraction templates, web services, and internal tools.',
+            'Clarified stakeholder requirements and developed extraction and validation workflows for five real estate portals.',
+            'Contributed to a large data platform with hundreds of crawlers, extraction templates, services and internal tools.',
             'Built PHP/Symfony backend applications, REST APIs, and Python/Scrapy extraction pipelines.',
             'Designed data validation, comparison, monitoring systems, and operational dashboards.',
             'Participated in system design, testing, deployment, troubleshooting, and maintenance.',
@@ -20,7 +33,7 @@ export const experienceData = [
         jobtitle: 'Freelance Software Engineer',
         startYear: 'April 2025',
         endYear: 'August 2025',
-        description: 'Freelance development of custom web applications, e-commerce solutions, CMS websites, and third-party integrations.',
+        description: 'Part-time freelance engagement alongside Zeropoint.HR, delivering custom web applications, CMS websites and integrations.',
         highlights: [
             'Integrated Shopify with a Laravel-based application.',
             'Developed a custom Craft CMS website from scratch.',
@@ -30,13 +43,13 @@ export const experienceData = [
     {
         id: 2,
         company: 'Vizz Web Solutions',
-        jobtitle: 'Senior Web Developer',
+        jobtitle: 'Senior Web Developer / Team Lead',
         startYear: 'February 2018',
         endYear: 'February 2020',
         description: 'Progressed from PHP Developer to Senior Full-Stack Developer and Team Lead.',
         highlights: [
-            'Led development teams through planning, implementation, and delivery of web applications.',
-            'Translated business requirements into full-stack applications, backend services, and REST APIs.',
+            'Led delivery of 4+ enterprise web applications from requirements through production release.',
+            'Coordinated client priorities and milestones; mentored four junior developers through reviews and technical guidance.',
             'Collaborated with cross-functional teams on client-facing software.',
         ],
     },
