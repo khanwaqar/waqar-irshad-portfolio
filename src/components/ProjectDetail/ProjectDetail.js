@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { projectsData } from '../../data/projectsData';
+import { productCaseStudies } from '../../data/productCaseStudies';
 import { headerData } from '../../data/headerData';
 import { contactsData } from '../../data/contactsData';
 import SEO from '../SEO/SEO';
@@ -19,6 +20,7 @@ function ProjectDetail() {
         );
     }
 
+    const caseStudy = productCaseStudies[project.slug];
     const screenshot = project.image && project.image.startsWith('/images/projects/');
     const relatedProjects = projectsData
         .filter((item) => item.slug !== project.slug && item.category === project.category)
@@ -102,6 +104,26 @@ function ProjectDetail() {
                                 {project.problem && <article><h3>The challenge</h3><p>{project.problem}</p></article>}
                                 {project.solution && <article><h3>My approach</h3><p>{project.solution}</p></article>}
                             </div>
+                        </section>
+                    )}
+
+                    {caseStudy && (
+                        <section className="portfolio-detail-section">
+                            <div className="portfolio-kicker">Product case study</div>
+                            <h2>From problem to delivery</h2>
+                            <div className="portfolio-detail-columns">
+                                <article><h3>My role</h3><p>{caseStudy.role}</p></article>
+                                <article><h3>Users &amp; context</h3><p>{caseStudy.users}</p></article>
+                            </div>
+                            <h2 className="portfolio-case-heading">Key decisions</h2>
+                            <ul className="portfolio-case-list">{caseStudy.decisions.map((decision) => <li key={decision}>{decision}</li>)}</ul>
+                            <div className="portfolio-detail-columns">
+                                <article><h3>Delivered so far</h3><p>{caseStudy.delivered}</p></article>
+                                <article><h3>Next step</h3><p>{caseStudy.next}</p></article>
+                            </div>
+                            <h2 className="portfolio-case-heading">Success signals to monitor</h2>
+                            <p className="portfolio-detail-copy">Potential evaluation criteria, not reported results.</p>
+                            <ul className="portfolio-feature-grid">{caseStudy.signals.map((signal) => <li key={signal}>{signal}</li>)}</ul>
                         </section>
                     )}
 
