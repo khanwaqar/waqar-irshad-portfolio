@@ -61,7 +61,7 @@ function PortfolioHome() {
             <header className="portfolio-nav">
                 <div className="portfolio-wrap portfolio-nav-inner">
                     <a className="portfolio-brand" href="#home" onClick={closeMenu} aria-label="Waqar Irshad home">
-                        <span className="portfolio-brand-mark">W</span>
+                        <span className="portfolio-brand-mark" aria-hidden="true" />
                         <span>Waqar Irshad<span className="portfolio-brand-dot">.</span></span>
                     </a>
                     <button
