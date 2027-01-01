@@ -9,14 +9,11 @@ import ThemeContextProvider from './contexts/ThemeContext'
 import "slick-carousel/slick/slick.css"; 
 import "slick-carousel/slick/slick-theme.css";
 
-const rootElement = document.getElementById('root');
-const renderApp = rootElement.hasChildNodes() ? ReactDOM.hydrate : ReactDOM.render;
-
-renderApp(
-  <ThemeContextProvider>
-    <App />
-  </ThemeContextProvider>,
-  rootElement
+ReactDOM.render(
+    <ThemeContextProvider>
+      <App />
+    </ThemeContextProvider>,
+  document.getElementById('root')
 );
 
 

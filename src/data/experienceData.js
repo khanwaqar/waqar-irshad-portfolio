@@ -21,7 +21,6 @@ export const experienceData = [
         description: 'Commercial engineering for a European real estate platform through Zeropoint.HR, translating data-quality and operational needs into reliable software.',
         highlights: [
             'Clarified stakeholder requirements and developed extraction and validation workflows for five real estate portals.',
-            'Contributed to pipelines processing 100,000+ property records daily and workflows that reduced manual data-validation effort by 80%.',
             'Contributed to a large data platform with hundreds of crawlers, extraction templates, services and internal tools.',
             'Built PHP/Symfony backend applications, REST APIs, and Python/Scrapy extraction pipelines.',
             'Designed data validation, comparison, monitoring systems, and operational dashboards.',
