@@ -27,7 +27,7 @@ function SEO({
             knowsAbout: [
                 'Product management', 'Product roadmaps', 'Technical leadership', 'SaaS', 'AI automation',
                 'PHP', 'Symfony', 'Laravel', 'Python', 'Scrapy', 'Data engineering',
-                'REST APIs', 'React', 'Next.js', 'Software architecture',
+                'REST APIs', 'React', 'Next.js', 'Software architecture', 'Technical product leadership', 'Product discovery', 'Product delivery',
             ],
             address: {
                 '@type': 'PostalAddress',

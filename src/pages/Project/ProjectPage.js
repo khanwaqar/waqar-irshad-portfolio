@@ -47,7 +47,7 @@ function ProjectPage() {
             <SEO title={`Projects | ${headerData.name}`} description={description} url={`${headerData.siteUrl}/projects`} structuredData={projectsSchema} />
             <header className="portfolio-nav">
                 <div className="portfolio-wrap portfolio-nav-inner">
-                    <Link className="portfolio-brand" to="/" aria-label="Waqar Irshad home"><span className="portfolio-brand-mark">W</span><span>Waqar Irshad<span className="portfolio-brand-dot">.</span></span></Link>
+                    <Link className="portfolio-brand" to="/" aria-label="Waqar Irshad home"><span className="portfolio-brand-mark" aria-hidden="true" /><span>Waqar Irshad<span className="portfolio-brand-dot">.</span></span></Link>
                     <nav className="portfolio-detail-nav" aria-label="Project navigation"><a href="/#work">Selected work</a><a href="/#expertise">Expertise</a></nav>
                     <a className="portfolio-nav-cta" href={`mailto:${contactsData.email}`}>Let’s talk <span aria-hidden="true">↗</span></a>
                 </div>
